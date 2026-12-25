@@ -90,6 +90,15 @@
     .project p { color: var(--muted); margin: 0 0 17px; font-size: .94rem; }
     .project .tags { margin-top: auto; }
     .metric { color: var(--accent-2); font-weight: 800; font-size: .9rem; margin: -5px 0 15px; }
+    .experience-card { width: 100%; padding: 26px; border: 1px solid var(--line); background: linear-gradient(160deg, rgba(20,31,54,.95), rgba(13,21,38,.95)); border-radius: var(--radius); text-align: left; }
+    .experience-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 18px; flex-wrap: wrap; text-align: left; }
+    .experience-header h3 { margin: 0 0 4px; font-size: 1.2rem; }
+    .experience-header h4 { margin: 0 0 3px; color: var(--accent-2); font-size: 1rem; font-weight: 700; }
+    .experience-header p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .experience-date { color: var(--accent-2); font-size: .88rem; font-weight: 750; }
+    .experience-details { margin: 22px 0; padding-left: 21px; color: var(--muted); text-align: left; }
+    .experience-details li { padding-left: 4px; margin: 0 0 9px; }
+    .experience-tags { display: flex; justify-content: flex-start; flex-wrap: wrap; gap: 8px; }
     .timeline { display: grid; gap: 14px; }
     .timeline-item { display: grid; grid-template-columns: 145px 1fr; gap: 20px; padding: 22px; border: 1px solid var(--line); background: rgba(17,26,46,.72); border-radius: 18px; }
     .timeline-date { color: var(--accent-2); font-size: .86rem; font-weight: 750; }
@@ -130,7 +139,7 @@
     <nav class="container">
       <a class="brand" href="#home">TIRTH<span>.</span></a>
       <div class="nav-links">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a>
       </div>
       <a class="nav-cta" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
     </nav>
@@ -259,72 +268,36 @@
         </div>
       </div>
     </section>
-    <!-- Experience Section -->
-<section id="experience" class="section">
 
-    <div class="section-heading" style="text-align: center;">
-        <span class="eyebrow">Professional Experience</span>
-        <h2>Where I've Worked.</h2>
-        <p>Practical experience applying data science, machine learning, and AI to real-world problems.</p>
-    </div>
-
-    <div class="experience-card" style="
-        width: 100%;
-        max-width: 850px;
-        margin: 40px auto 0;
-        box-sizing: border-box;
-        text-align: left;
-    ">
-
-        <div class="experience-header" style="
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            flex-wrap: wrap;
-            gap: 12px;
-            text-align: left;
-        ">
-            <div>
-                <h3>Data Science Intern</h3>
-                <h4>iSoftrend System</h4>
-                <p>Ahmedabad, Gujarat, India</p>
-            </div>
-
-            <span class="experience-date">
-                January 2025 – April 2025
-            </span>
+    <section id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div><div class="kicker">Professional Experience</div><h2>Where I've worked.</h2></div>
+          <p class="section-intro">Applying data science, machine learning, and analytical techniques to practical problems.</p>
         </div>
-
-        <ul class="experience-details" style="
-            text-align: left;
-            padding-left: 22px;
-            margin-top: 20px;
-        ">
+        <article class="experience-card">
+          <div class="experience-header">
+            <div>
+              <h3>Data Science Intern</h3>
+              <h4>iSoftrend System</h4>
+              <p>Ahmedabad, Gujarat, India</p>
+            </div>
+            <span class="experience-date">January 2025 – April 2025</span>
+          </div>
+          <ul class="experience-details">
             <li>Worked on machine learning, deep learning, time-series forecasting, predictive analytics, and image processing tasks.</li>
             <li>Performed data preprocessing, data cleaning, feature engineering, and exploratory data analysis to prepare datasets for model development.</li>
             <li>Applied Python libraries including Pandas, NumPy, Scikit-learn, TensorFlow, and PyTorch for data analysis and machine learning workflows.</li>
             <li>Explored big data analytics using Apache Spark and contributed to data-driven analytical solutions.</li>
             <li>Supported model evaluation, visualization, and dashboard development to communicate analytical findings.</li>
-        </ul>
+          </ul>
+          <div class="experience-tags">
+            <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Scikit-learn</span><span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">Apache Spark</span><span class="tag">Machine Learning</span>
+          </div>
+        </article>
+      </div>
+    </section>
 
-        <div class="experience-tags" style="
-            display: flex;
-            justify-content: flex-start;
-            flex-wrap: wrap;
-            gap: 8px;
-        ">
-            <span>Python</span>
-            <span>Pandas</span>
-            <span>NumPy</span>
-            <span>Scikit-learn</span>
-            <span>TensorFlow</span>
-            <span>PyTorch</span>
-            <span>Apache Spark</span>
-            <span>Machine Learning</span>
-        </div>
-
-    </div>
-</section>
     <section id="education">
       <div class="container">
         <div class="section-head">
